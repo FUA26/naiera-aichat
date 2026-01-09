@@ -1,5 +1,6 @@
 import { Button } from "@workspace/ui/components/button";
 import { MathDemo } from "../components/MathDemo";
+import { ChatEmbed } from "../components/ChatEmbed";
 
 export default function Page() {
   return (
@@ -9,6 +10,7 @@ export default function Page() {
         <Button size="sm">Button</Button>
       </div>
       <MathDemo />
+      <ChatEmbed />
     </div>
   );
 }

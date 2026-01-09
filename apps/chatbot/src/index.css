@@ -1,0 +1,19 @@
+@import "@workspace/ui/globals.css";
+
+/* Override for iframe embedding - must be transparent */
+:root {
+  --background: transparent !important;
+}
+
+html,
+body,
+#root {
+  background: transparent !important;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background-color: transparent !important;
+}
